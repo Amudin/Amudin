@@ -11,8 +11,8 @@ I'm an AI and full-stack engineer who takes products from idea to production. I 
 
 | Project | What it does | Stack |
 |---|---|---|
-| [**serverless-llm-pipeline**](https://github.com/Amudin/serverless-llm-pipeline) <sub>🚧 in progress</sub> | Document pipeline on AWS. A FastAPI endpoint starts a Step Functions workflow that chunks text, summarizes chunks in parallel with an LLM, merges them and extracts structured JSON, with retries, failure handling and a review path for low-confidence results. | Python · FastAPI · Lambda · Step Functions · DynamoDB · SAM · Bedrock |
-| [**mcp-postgres-evals**](https://github.com/Amudin/mcp-postgres-evals) <sub>🚧 in progress</sub> | Read-only Postgres server for the Model Context Protocol plus an eval harness that scores an AI agent's answers against ground-truth SQL, and checks that it never writes data and ignores instructions planted in the database. | TypeScript · MCP · PostgreSQL (PGlite) · Vitest |
+| [**serverless-llm-pipeline**](https://github.com/Amudin/serverless-llm-pipeline) | Document pipeline on AWS. A FastAPI endpoint starts a Step Functions workflow that chunks text, summarizes chunks in parallel with an LLM, merges them and extracts structured JSON, with retries, failure handling and a review path for low-confidence results. | Python · FastAPI · Lambda · Step Functions · DynamoDB · SAM · Bedrock |
+| [**mcp-postgres-evals**](https://github.com/Amudin/mcp-postgres-evals) | Read-only Postgres server for the Model Context Protocol plus an eval harness that scores an AI agent's answers against ground-truth SQL, and checks that it never writes data and ignores instructions planted in the database. | TypeScript · MCP · PostgreSQL (PGlite) · Vitest |
 | [**Gesture & Voice Virtual Mouse**](https://github.com/Amudin/Gesture-and-voice-controlled-vertual-mouse) | Hands-free computer control: move and click the cursor with hand gestures and voice commands. | Python |
 | [**Hostel-management-app**](https://github.com/Amudin/Hostel-management-app) | Booking system with room reservations, payments, a contact inbox and an admin panel. | PHP · MySQL · JavaScript |
 
